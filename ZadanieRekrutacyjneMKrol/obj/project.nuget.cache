@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "cEVjaK4VGGM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\mkrol\\source\\repos\\ZadanieRekrutacyjneMKrol\\ZadanieRekrutacyjneMKrol.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\mkrol\\.nuget\\packages\\firebirdsql.data.firebirdclient\\10.3.4\\firebirdsql.data.firebirdclient.10.3.4.nupkg.sha512"
+  ],
+  "logs": []
+}
